@@ -1,1 +1,1 @@
-# Medical_Image_Digonstic_Assistance
+# Medical_Image_Digonstic_A
